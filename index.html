@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bauer Roofing — Discovery Questions (Nathan)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f7f6f3;color:#1a1a1a;line-height:1.65}
+.page{max-width:740px;margin:0 auto;padding:40px 24px 80px}
+.header{border-bottom:3px solid #1a3a5c;padding-bottom:22px;margin-bottom:36px}
+.header h1{font-size:22px;font-weight:700;color:#1a3a5c;letter-spacing:-.3px}
+.header .sub{color:#666;font-size:14px;margin-top:6px}
+.intro{background:#eef3f8;border-left:4px solid #1a3a5c;padding:16px 20px;border-radius:4px;margin-bottom:36px;font-size:15px;color:#333;font-style:italic}
+.section{margin-bottom:44px}
+.section-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:#1a3a5c;border-bottom:1px solid #c8d8e8;padding-bottom:8px;margin-bottom:24px}
+.q{margin-bottom:28px}
+.q>label{display:block;font-size:15px;font-weight:600;color:#111;margin-bottom:10px}
+.hint{font-size:13px;color:#888;font-weight:400;font-style:italic;margin-top:3px;display:block}
+.radio-group,.check-group{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+.radio-group label,.check-group label{font-weight:400;font-size:15px;display:flex;align-items:flex-start;gap:10px;cursor:pointer;color:#333}
+.radio-group input,.check-group input{margin-top:3px;flex-shrink:0;width:16px;height:16px;accent-color:#1a3a5c}
+.scale-wrap{margin-top:10px}
+.scale{display:flex;gap:6px;flex-wrap:wrap}
+.scale label{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;color:#666;cursor:pointer;min-width:36px}
+.scale input{width:18px;height:18px;accent-color:#1a3a5c}
+.scale-ends{display:flex;justify-content:space-between;font-size:12px;color:#888;font-style:italic;margin-top:4px}
+textarea,input[type=text]{width:100%;padding:10px 12px;border:1.5px solid #ccc;border-radius:6px;font-size:15px;font-family:inherit;background:#fff;color:#1a1a1a;transition:border-color .15s;margin-top:8px;resize:vertical}
+textarea{min-height:90px}
+textarea:focus,input[type=text]:focus{outline:none;border-color:#1a3a5c}
+.nathan-block{background:#f1f6f1;border-left:4px solid #2e6b2e;padding:24px;border-radius:4px;margin-bottom:44px}
+.nathan-block .section-title{color:#2e6b2e;border-color:#a8c8a8}
+.submit-area{margin-top:48px;padding-top:32px;border-top:2px solid #1a3a5c;text-align:center}
+.submit-area p{color:#666;font-size:14px;margin-bottom:18px}
+.btn-primary{background:#1a3a5c;color:#fff;border:none;padding:14px 44px;font-size:16px;font-weight:600;border-radius:6px;cursor:pointer;letter-spacing:.3px;transition:background .15s}
+.btn-primary:hover{background:#0f2740}
+.btn-copy{background:#fff;color:#1a3a5c;border:2px solid #1a3a5c;padding:12px 32px;font-size:15px;font-weight:600;border-radius:6px;cursor:pointer;margin-left:12px;transition:all .15s}
+.btn-copy:hover{background:#1a3a5c;color:#fff}
+#results{display:none;margin-top:32px;text-align:left;background:#fff;border:1.5px solid #c8d8e8;border-radius:8px;padding:24px}
+#results h3{font-size:15px;color:#1a3a5c;margin-bottom:12px;font-weight:700}
+#results pre{font-size:13px;line-height:1.7;white-space:pre-wrap;color:#222;font-family:inherit;background:#f7f6f3;padding:16px;border-radius:6px;max-height:400px;overflow-y:auto}
+.action-row{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+.action-row .btn-primary,.action-row .btn-copy{margin:0}
+.copied{color:#2e6b2e;font-size:13px;font-weight:600;margin-top:8px;display:none}
+@media(max-width:500px){.page{padding:24px 16px 60px}.scale{gap:4px}.scale label{min-width:30px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Bauer Roofing &amp; Construction</h1>
+    <div class="sub">Discovery Questionnaire &nbsp;·&nbsp; <strong>Nathan</strong> &nbsp;·&nbsp; Prepared by Jon @ TCG &nbsp;·&nbsp; June 2026</div>
+  </div>
+
+  <div class="intro">
+    A few questions so we build around your actual business, not a template. There are no wrong answers — and "we're not ready for that" is a perfectly good answer to any of these.
+  </div>
+
+  <form id="qform">
+
+    <!-- PART 1: ORIENTATION -->
+    <div class="section">
+      <div class="section-title">Part 1 — Orientation</div>
+
+      <div class="q">
+        <label>1. On a scale of 1–10, how urgent is fixing <strong>lead generation</strong> in the next 90 days?
+          <span class="hint">1 = nice-to-have &nbsp;·&nbsp; 10 = actively losing money right now</span>
+        </label>
+        <div class="scale-wrap">
+          <div class="scale">
+            <label><input type="radio" name="q1" value="1">1</label>
+            <label><input type="radio" name="q1" value="2">2</label>
+            <label><input type="radio" name="q1" value="3">3</label>
+            <label><input type="radio" name="q1" value="4">4</label>
+            <label><input type="radio" name="q1" value="5">5</label>
+            <label><input type="radio" name="q1" value="6">6</label>
+            <label><input type="radio" name="q1" value="7">7</label>
+            <label><input type="radio" name="q1" value="8">8</label>
+            <label><input type="radio" name="q1" value="9">9</label>
+            <label><input type="radio" name="q1" value="10">10</label>
+          </div>
+          <div class="scale-ends"><span>nice-to-have</span><span>actively losing money</span></div>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>2. Same scale — urgency on the <strong>back-office</strong> side (follow-up, reporting, reviews)?</label>
+        <div class="scale-wrap">
+          <div class="scale">
+            <label><input type="radio" name="q2" value="1">1</label>
+            <label><input type="radio" name="q2" value="2">2</label>
+            <label><input type="radio" name="q2" value="3">3</label>
+            <label><input type="radio" name="q2" value="4">4</label>
+            <label><input type="radio" name="q2" value="5">5</label>
+            <label><input type="radio" name="q2" value="6">6</label>
+            <label><input type="radio" name="q2" value="7">7</label>
+            <label><input type="radio" name="q2" value="8">8</label>
+            <label><input type="radio" name="q2" value="9">9</label>
+            <label><input type="radio" name="q2" value="10">10</label>
+          </div>
+          <div class="scale-ends"><span>nice-to-have</span><span>actively losing money</span></div>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>3. You and Travis bring different views — that's clearly your edge. When you two disagree on a direction, how do you settle it?
+          <span class="hint">So a recommendation from me actually lands with both of you.</span>
+        </label>
+        <textarea name="q3" placeholder="How it usually works when you see things differently..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>4. Have you set any budget for outside marketing or systems help this year?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q4" value="Yes, a number exists">Yes — a number exists</label>
+          <label><input type="radio" name="q4" value="No number set, but open to it">No number set, but open to the right fit</label>
+          <label><input type="radio" name="q4" value="Need to see ROI first">Need to see the ROI case before committing</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>5. You mentioned starting slower to build cash. What does a comfortable first-90-day spend feel like?
+          <span class="hint">Ballpark is fine — this isn't a commitment, just helps me size the right entry point.</span>
+        </label>
+        <input type="text" name="q5" placeholder="e.g. 'under $2K/mo to start' or 'depends on what we get'">
+      </div>
+    </div>
+
+    <!-- PART 2: LEADS -->
+    <div class="section">
+      <div class="section-title">Part 2 — Leads (your #1)</div>
+
+      <div class="q">
+        <label>6. Where do leads come from <strong>today</strong>? Check all that apply and rank the top 1–2 if you can.
+          <span class="hint">Rank in the text box below.</span>
+        </label>
+        <div class="check-group">
+          <label><input type="checkbox" name="q6" value="Door-knocking">Door-knocking</label>
+          <label><input type="checkbox" name="q6" value="Referrals / word of mouth">Referrals / word of mouth</label>
+          <label><input type="checkbox" name="q6" value="Google (organic / maps)">Google (organic / maps)</label>
+          <label><input type="checkbox" name="q6" value="Google Ads / LSA">Google Ads / Local Services Ads</label>
+          <label><input type="checkbox" name="q6" value="Social media">Social media</label>
+          <label><input type="checkbox" name="q6" value="Insurance / adjuster network">Insurance / adjuster network</label>
+          <label><input type="checkbox" name="q6" value="Weather / storm events">Weather / storm events</label>
+          <label><input type="checkbox" name="q6" value="Other">Other</label>
+        </div>
+        <input type="text" name="q6_rank" placeholder="Top 1-2 ranked, or any notes...">
+      </div>
+
+      <div class="q">
+        <label>7. Roughly how many leads/month right now? And what does "this is working" look like in 6 months?</label>
+        <textarea name="q7" placeholder="Current volume + your 6-month target..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>8. Door-knocking is fading. Which channels are you <strong>most curious to test</strong>? Check all that interest you.</label>
+        <div class="check-group">
+          <label><input type="checkbox" name="q8" value="Google LSA / PPC">Google Local Services Ads / PPC</label>
+          <label><input type="checkbox" name="q8" value="Snapchat geo">Snapchat (geo / storm-targeting)</label>
+          <label><input type="checkbox" name="q8" value="TikTok">TikTok</label>
+          <label><input type="checkbox" name="q8" value="Instagram">Instagram</label>
+          <label><input type="checkbox" name="q8" value="LinkedIn">LinkedIn (authority / referral)</label>
+          <label><input type="checkbox" name="q8" value="Referral system (formal)">Referral system (structured program)</label>
+          <label><input type="checkbox" name="q8" value="SEO / Google Maps rank">SEO / Google Maps rank</label>
+          <label><input type="checkbox" name="q8" value="Storm/weather-triggered outreach">Storm / weather-triggered outreach</label>
+          <label><input type="checkbox" name="q8" value="Not sure yet">Not sure yet — open to the recommendation</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>9. Snapchat came up — one of your reps used it to find hail damage by location. Is that a <em>lead-finding</em> tool you want explored, a <em>content/brand</em> channel, or both?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q9" value="Lead-finding (geo / storm targeting)">Lead-finding — find hail-hit neighborhoods fast</label>
+          <label><input type="radio" name="q9" value="Content / brand awareness">Content / brand awareness for buyers</label>
+          <label><input type="radio" name="q9" value="Both">Both</label>
+          <label><input type="radio" name="q9" value="Not a priority">Not a priority — was just a thought</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>10. The cigar-lounge construction line — do you want leads for that from day one, or after the showcase build is done?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q10" value="Day one - leads now">Day one — start building awareness now</label>
+          <label><input type="radio" name="q10" value="After showcase">After the showcase build is live, then promote</label>
+          <label><input type="radio" name="q10" value="Not sure yet">Not sure yet</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>10b. Are you running <strong>Google Local Services Ads</strong> (the "Google Guaranteed" badge)? Is your Google Business Profile claimed and actively posted to?</label>
+        <textarea name="q10b" placeholder="LSA status, Google Guaranteed badge, GBP activity level..."></textarea>
+      </div>
+    </div>
+
+    <!-- PART 3: FOLLOW-UP, REPORTS, REVIEWS -->
+    <div class="section">
+      <div class="section-title">Part 3 — Follow-Up, Reports &amp; Reviews</div>
+
+      <div class="q">
+        <label>11. When a homeowner calls or fills out a form, walk me through the first 24 hours today — who responds, how fast, in what tool? <strong>And pin the number: on average, how many minutes until a real human makes first contact?</strong>
+          <span class="hint">The minutes-to-first-contact number is the before/after we'll move — it's the single biggest ROI lever in roofing right now.</span>
+        </label>
+        <textarea name="q11" placeholder="Who gets the lead, what happens first, how many minutes until first human contact..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>12. After an inspection or estimate that doesn't close same-day, what does follow-up look like?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q12" value="Manual - someone makes a call / sends a text">Manual — someone makes a call or sends a text</label>
+          <label><input type="radio" name="q12" value="Automated sequence">Automated sequence (emails / texts go out on their own)</label>
+          <label><input type="radio" name="q12" value="Hit or miss - depends on the rep">Hit or miss — depends on the rep</label>
+          <label><input type="radio" name="q12" value="They come back to us if interested">They come back to us if they're interested</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>13. The field-report problem you named — what <strong>actually breaks</strong> most often?</label>
+        <div class="check-group">
+          <label><input type="checkbox" name="q13" value="Techs not sending on time">Techs not sending reports on time</label>
+          <label><input type="checkbox" name="q13" value="Missing photos">Missing photos</label>
+          <label><input type="checkbox" name="q13" value="Wrong / unclear photos">Wrong or unclear photos</label>
+          <label><input type="checkbox" name="q13" value="The writeup itself is the bottleneck">The writeup itself is the bottleneck (nobody likes writing)</label>
+          <label><input type="checkbox" name="q13" value="Getting photos from phone to the office">Getting photos from phone to the office</label>
+        </div>
+        <input type="text" name="q13_other" placeholder="Anything else worth adding...">
+      </div>
+
+      <div class="q">
+        <label>14. You're at ~83 Google reviews and want 150 by end of next month. What's the current ask process? Would a "screen-for-happy-first" flow — where the system identifies happy customers before asking for a public review — work for your team?</label>
+        <textarea name="q14" placeholder="How reviews are currently requested + your read on the screen-first approach..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>14b. When a <strong>hail storm hits DFW</strong>, do you have anything that fires automatically to capture the demand surge — or is it all manual and reactive right now?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q14b" value="Yes - automated response fires">Yes — something automated goes out</label>
+          <label><input type="radio" name="q14b" value="No - manual and reactive">No — it's all manual / reactive</label>
+          <label><input type="radio" name="q14b" value="Partial - some is automated">Partial — some is automated, some is manual</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>14c. Would you be willing to <strong>publish real pricing and "how to spot a storm-chaser scam" content</strong>?
+          <span class="hint">This is the single biggest trust + AI-search win right now — and almost no roofer is brave enough. Your "caring for your castle" brand is built for it.</span>
+        </label>
+        <div class="radio-group">
+          <label><input type="radio" name="q14c" value="Yes absolutely - that's on brand for us">Yes — that's exactly on-brand for us</label>
+          <label><input type="radio" name="q14c" value="Open to it with the right framing">Open to it with the right framing</label>
+          <label><input type="radio" name="q14c" value="Need to think about it">Need to think about it</label>
+          <label><input type="radio" name="q14c" value="Not comfortable putting pricing public">Not comfortable putting pricing public</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- PART 4: SYSTEMS -->
+    <div class="section">
+      <div class="section-title">Part 4 — Systems &amp; the Long-Term Build</div>
+
+      <div class="q">
+        <label>15. Current CRM is <strong>Roofr</strong> — what does it do well, and where does it fall short or flat-out can't do what you need?</label>
+        <textarea name="q15" placeholder="What's working in Roofr, what's missing or frustrating..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>16. The <strong>field photo → AI "is this hail damage / which vent / should this be replaced?"</strong> tool — rank its value to you right now.</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q16" value="Must-have - this solves a real daily pain">Must-have — solves a real daily pain</label>
+          <label><input type="radio" name="q16" value="Strong - big help but not do-or-die">Strong — big help but not do-or-die</label>
+          <label><input type="radio" name="q16" value="Nice-to-have - would use it but not urgent">Nice-to-have — would use it but not urgent</label>
+          <label><input type="radio" name="q16" value="Later - after the lead / review system is running">Later — after the lead + review system is running</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>17. Today, how do photos get from a tech's phone into your system?</label>
+        <textarea name="q17" placeholder="e.g. text to the office, shared Google Drive folder, email, Roofr, something else..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>18. The <strong>"in case I die" / right-of-succession</strong> continuity plan — you mentioned you're already starting one. Is that in scope for this engagement, or a later phase?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q18" value="In scope - want this built as part of engagement">In scope — want this built as part of it</label>
+          <label><input type="radio" name="q18" value="Later phase">Later phase — not urgent right now</label>
+          <label><input type="radio" name="q18" value="Already handling it ourselves">Already handling it ourselves</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>19. Which service lines do you want to have <strong>their own lead source that cross-talks</strong> to the others (so a roofing customer also gets a lighting offer, etc.)?</label>
+        <div class="check-group">
+          <label><input type="checkbox" name="q19" value="Roof sales">Roof sales</label>
+          <label><input type="checkbox" name="q19" value="Roof repairs">Roof repairs</label>
+          <label><input type="checkbox" name="q19" value="Lighting systems">Lighting systems</label>
+          <label><input type="checkbox" name="q19" value="Cigar lounges / custom construction">Cigar lounges / custom construction</label>
+          <label><input type="checkbox" name="q19" value="Other">Other</label>
+        </div>
+        <input type="text" name="q19_other" placeholder="Other lines, or any notes on the cross-sell vision...">
+      </div>
+    </div>
+
+    <!-- PART 5: FIT & CADENCE -->
+    <div class="section">
+      <div class="section-title">Part 5 — Fit &amp; Cadence</div>
+
+      <div class="q">
+        <label>20. Annual revenue range? <span class="hint">Helps me size the right engagement tier. Prefer not to say is completely fine.</span></label>
+        <div class="radio-group">
+          <label><input type="radio" name="q20" value="Under $500K">Under $500K</label>
+          <label><input type="radio" name="q20" value="$500K - $1M">$500K – $1M</label>
+          <label><input type="radio" name="q20" value="$1M - $3M">$1M – $3M</label>
+          <label><input type="radio" name="q20" value="$3M+">$3M+</label>
+          <label><input type="radio" name="q20" value="Prefer not to say">Prefer not to say</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>21. You invited me to the Monday morning sales meetings. What's the preferred working rhythm with Jon going forward?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q21" value="Weekly in-person">Weekly in-person</label>
+          <label><input type="radio" name="q21" value="Biweekly in-person">Biweekly in-person</label>
+          <label><input type="radio" name="q21" value="Zoom meetings">Zoom / video calls</label>
+          <label><input type="radio" name="q21" value="Send me recordings to review">Send me recordings, I review async</label>
+          <label><input type="radio" name="q21" value="Mix - depends on the week">Mix — depends on what's happening</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label>22. What would make you say in 12 months, <em>"hiring Jon was obviously the right call"</em> — the one number or change in your day that proves it?</label>
+        <textarea name="q22" placeholder="The single metric or change that means 'this worked'..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>23. Beyond roofing — what are you really building toward in 3–5 years?</label>
+        <textarea name="q23" placeholder="The bigger picture: the empire, the exit, the lifestyle, the cigar lounges — whatever the real vision is..."></textarea>
+      </div>
+    </div>
+
+    <!-- NATHAN-ONLY -->
+    <div class="nathan-block">
+      <div class="section-title">A few more for you specifically, Nathan</div>
+
+      <div class="q">
+        <label>N1. You said there's no system that does what Bauer needs. If money and time weren't limits — describe the system in your head.</label>
+        <textarea name="n1" placeholder="The full vision: what it tracks, who uses it, what it tells you, how the lines connect..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>N2. On insurance claims — your differentiator. Where do jobs stall, get lost, or leave supplement money on the table? Is Jasmine the single point of failure if she's out?</label>
+        <textarea name="n2" placeholder="Where the claims process breaks down, dependency on Jasmine, etc..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>N3. Which of your service lines drive the most revenue, and do you know which have the best margins?</label>
+        <textarea name="n3" placeholder="Revenue ranking, margin awareness, any blind spots..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>N4. The cigar-lounge venture — what's the 12-month goal, and what do you need built first? (Showcase, pricing, lead funnel, all of it?)</label>
+        <textarea name="n4" placeholder="12-month goal + what gets built first..."></textarea>
+      </div>
+
+      <div class="q">
+        <label>N5. What's the one thing you're personally doing right now that you know you shouldn't have to be?</label>
+        <textarea name="n5" placeholder="The thing that's on your plate that shouldn't be..."></textarea>
+      </div>
+    </div>
+
+    <div class="submit-area">
+      <p>Hit the button below — your answers will be formatted and ready to copy or email directly to Jon.</p>
+      <button type="submit" class="btn-primary">Compile My Answers</button>
+    </div>
+
+  </form>
+
+  <div id="results">
+    <h3>Your answers — ready to send</h3>
+    <pre id="answer-text"></pre>
+    <div class="action-row">
+      <button class="btn-copy" onclick="copyAnswers()">Copy to Clipboard</button>
+      <button class="btn-primary" onclick="emailAnswers()">Open in Email</button>
+    </div>
+    <div class="copied" id="copied-msg">Copied!</div>
+  </div>
+
+</div>
+
+<script>
+const QLABELS = {
+  q1:  '1. Lead gen urgency (1–10)',
+  q2:  '2. Back-office urgency (1–10)',
+  q3:  '3. How you and Travis settle disagreements',
+  q4:  '4. Budget for marketing/systems help',
+  q5:  '5. Comfortable first-90-day spend',
+  q6:  '6. Where leads come from today',
+  q6_rank: '   Top 1–2 ranked / notes',
+  q7:  '7. Current monthly leads + 6-month target',
+  q8:  '8. Channels most curious to test',
+  q9:  '9. Snapchat — lead tool, content, or both',
+  q10: '10. Cigar-lounge leads — day one or after showcase',
+  q10b:'10b. Google LSA / Google Guaranteed / GBP status',
+  q11: '11. First 24 hrs after a lead comes in + minutes to first contact',
+  q12: '12. Follow-up after estimate that doesn\'t close same-day',
+  q13: '13. What actually breaks in field reports',
+  q13_other: '   Other field-report notes',
+  q14: '14. Reviews — current ask process + screen-for-happy-first',
+  q14b:'14b. Automated storm-response?',
+  q14c:'14c. Willing to publish real pricing + storm-chaser scam content?',
+  q15: '15. Roofr — what works + what\'s missing',
+  q16: '16. Field photo → AI damage-ID tool — value ranking',
+  q17: '17. How photos get from phone to your system today',
+  q18: '18. Right-of-succession plan — scope now or later?',
+  q19: '19. Service lines that need cross-talking lead sources',
+  q19_other: '   Cross-sell notes',
+  q20: '20. Annual revenue range',
+  q21: '21. Preferred working rhythm with Jon',
+  q22: '22. The one thing that means "this worked" in 12 months',
+  q23: '23. What you\'re really building toward in 3–5 years',
+  n1:  'N1. The system in your head if money/time weren\'t limits',
+  n2:  'N2. Insurance claims — where jobs stall + Jasmine dependency',
+  n3:  'N3. Service lines by revenue + margin',
+  n4:  'N4. Cigar-lounge 12-month goal + what gets built first',
+  n5:  'N5. The one thing you\'re doing that you shouldn\'t have to be',
+};
+
+function getAnswers() {
+  const form = document.getElementById('qform');
+  const out = {};
+  // radios
+  form.querySelectorAll('input[type=radio]:checked').forEach(el => {
+    out[el.name] = el.value;
+  });
+  // checkboxes
+  form.querySelectorAll('input[type=checkbox]').forEach(el => {
+    if (!out[el.name]) out[el.name] = [];
+    if (el.checked) out[el.name].push(el.value);
+  });
+  // text/textarea
+  form.querySelectorAll('input[type=text], textarea').forEach(el => {
+    if (el.name) out[el.name] = el.value.trim();
+  });
+  return out;
+}
+
+function buildText(answers) {
+  let t = 'BAUER ROOFING — DISCOVERY QUESTIONNAIRE (NATHAN)\n';
+  t += '='.repeat(52) + '\n';
+  t += 'Submitted: ' + new Date().toLocaleDateString('en-US', {weekday:'long',year:'numeric',month:'long',day:'numeric'}) + '\n\n';
+  Object.keys(QLABELS).forEach(k => {
+    const val = answers[k];
+    const label = QLABELS[k];
+    let display = '';
+    if (Array.isArray(val)) display = val.length ? val.join(', ') : '(not answered)';
+    else display = (val && val.length) ? val : '(not answered)';
+    t += label + '\n' + display + '\n\n';
+  });
+  return t;
+}
+
+document.getElementById('qform').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const answers = getAnswers();
+  const text = buildText(answers);
+  document.getElementById('answer-text').textContent = text;
+  document.getElementById('results').style.display = 'block';
+  document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+function copyAnswers() {
+  const text = document.getElementById('answer-text').textContent;
+  navigator.clipboard.writeText(text).then(() => {
+    const msg = document.getElementById('copied-msg');
+    msg.style.display = 'block';
+    setTimeout(() => msg.style.display = 'none', 2500);
+  });
+}
+
+function emailAnswers() {
+  const text = document.getElementById('answer-text').textContent;
+  const subject = 'Bauer Roofing — Nathan Discovery Questionnaire';
+  window.location.href = 'mailto:jbmadl971@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+}
+</script>
+</body>
+</html>
